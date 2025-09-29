@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="form.css">
+	<title>Input gyakorlás</title>
+</head>
+<body>
+	<div class="d-flex-comtainer">
+		<h1>HTML Input típusok gyakorlása</h1>
+		<p>Töltsd ki az alábbi űrlapot:</p>
+		<form action="https://formspree.io/f/xrbypdne"  method="POST" >
+			<label >Név:
+			<input type="text" id="Név" name="Név" placeholder="Neved" >
+			</label>			
+			<label >Email:
+			<input type="email" id="email" name="email" >
+			</label>
+			
+			<label >Életkor:
+			<input type="number" id="age" name="age" min="1" max="120" ">
+			</label>
+			<label ">Születési dátum:
+			<input type="date" id="birthdate" name="birthdate" ">
+			</label>
+			<label >Kedvenc szín:
+			<input type="color" id="color" name="color" value="#ff0000" >
+			</label>
+			<label>Személyes weboldal:
+			<input type="url" id="website" name="website" placeholder="https://example.com" >
+			</label>
+			<button type="submit">Küldés</button>
+		</form>
+			
+		
+	</div>
+	
+</body>
+</html>

@@ -1,0 +1,12 @@
+.d-flex-comtainer {
+    display: flex;
+    height: 100vh; /* Vertikális középre igazítás a teljes magasságban */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}   
